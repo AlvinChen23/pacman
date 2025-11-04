@@ -1,0 +1,11 @@
+C:\Users\user\Desktop\pacnan\pacnan\bin\Debug\pacnan.exe.config
+C:\Users\user\Desktop\pacnan\pacnan\bin\Debug\pacnan.exe
+C:\Users\user\Desktop\pacnan\pacnan\bin\Debug\pacnan.pdb
+C:\Users\user\Desktop\pacnan\pacnan\obj\Debug\pacman.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\pacnan\pacnan\obj\Debug\pacnan.Form1.resources
+C:\Users\user\Desktop\pacnan\pacnan\obj\Debug\pacnan.Properties.Resources.resources
+C:\Users\user\Desktop\pacnan\pacnan\obj\Debug\pacman.csproj.GenerateResource.cache
+C:\Users\user\Desktop\pacnan\pacnan\obj\Debug\pacman.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\pacnan\pacnan\obj\Debug\pacnan.exe
+C:\Users\user\Desktop\pacnan\pacnan\obj\Debug\pacnan.pdb
+C:\Users\user\Desktop\pacnan\pacnan\obj\Debug\pacnan.exe.config
